@@ -1,0 +1,4 @@
+Hier kommen eure Aufnahmen hinein:
+  person1.wav  person2.wav  person3.wav  person4.wav  person5.wav
+(auch .m4a, .mp3, .aac oder .flac möglich)
+Danach im Ordner projekt:  python3 werkzeuge/bauen.py

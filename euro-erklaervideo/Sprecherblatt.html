@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Sprecherblatt Euro-Video</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday: ein Sprechzettel für fünf Zehntklässler
+   IDEA die Sprechkarte aus dem Tonstudio, im Look des Films (Tintenblau, Papier, Messing)
+   PICTURE das Zeitband des ganzen Films, maßstäblich, jede Person in ihrer Farbe
+   COLOUR Papierweiß-Grund, Tintenblau-Schrift, Messing und Orange als Marker
+   TYPE Inter für Zeiten und Hinweise, Source Serif 4 groß für den Sprechtext
+   LAYOUT Titel und Zeitband oben, darunter fünf Karten untereinander; auf dem Handy dasselbe, einspaltig */
+:root{color-scheme:light dark;--bg:light-dark(#F5EFE2,#0F1830);--card:light-dark(#FFFDF7,#18244A);--ink:light-dark(#14213D,#F1EBDD);--mute:light-dark(#5B6680,#A9B2C8);--line:light-dark(#DDD3BE,#2C3A63);--acc:#E4572E;--brass:#B48A2E}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(32px,6vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+.lead{font-size:17px;margin:0 0 6px}
+.leit{font-family:"Source Serif 4",Georgia,serif;font-size:19px;font-style:italic;margin:14px 0 22px;padding-left:14px;border-left:4px solid var(--brass)}
+.band{display:flex;height:58px;border-radius:12px;overflow:hidden;gap:2px}
+.seg{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px;text-decoration:none}
+.ticks{position:relative;height:22px;font-size:13px;color:var(--mute);margin-top:4px}
+.ticks span{position:absolute;transform:translateX(-50%)}.ticks span:first-child{transform:none}
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 8px}
+.nav a{padding:10px 16px;border-radius:999px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+.hinweis{color:var(--mute);font-size:15px;margin:8px 0 0}
+.person{background:var(--card);border:1px solid var(--line);border-top:8px solid var(--pf);border-radius:16px;padding:20px clamp(16px,4vw,28px);margin-top:28px;scroll-margin-top:12px}
+.ph h2{margin:0;font-size:26px;line-height:1.15;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px}
+.ph h2 small{font-size:17px;font-weight:600;color:var(--mute)}
+.nr{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--pf);color:#fff;font-size:20px;align-self:center}
+.fenster{margin:10px 0 0;font-size:17px}.fenster b{font-size:20px;white-space:nowrap}
+.einsatz,.ende{margin:14px 0;padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--pf) 14%,transparent);font-size:16px}
+.ende{background:transparent;border:1px dashed var(--line);color:var(--mute)}
+.beat{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.bz{font-weight:800;color:var(--mute);font-size:15px;padding-top:4px;white-space:nowrap}
+.regie{margin:0 0 6px;font-size:15px;color:var(--mute)}
+.sprech{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:clamp(21px,3.2vw,25px);line-height:1.5}
+h3{font-size:24px;margin:44px 0 10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:800}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:8px 0}summary{font-weight:600;cursor:pointer}
+ol.q{padding-left:20px}ol.q li{margin:0 0 14px}ol.q a{overflow-wrap:anywhere;color:var(--acc)}ol.q span{color:var(--mute);font-size:15px}
+ul.a li{margin:6px 0}code{font-size:14px;overflow-wrap:anywhere}
+@media(max-width:600px){.beat{grid-template-columns:1fr;gap:2px}.band{height:46px}.seg span{font-size:13px}table{font-size:13px}th,td{padding:6px 4px}}
+</style></head><body><div class="wrap">
+<h1>Sprecherblatt: Mit zwei Euro nach Paris</h1>
+<p class="lead">Der Euro – von der D-Mark bis zur Klassenfahrt · Gruppe 2 · Film 4:10 min · ein Aufnahmeblock pro Person</p>
+<p class="leit">Warum ist es ein Meilenstein der europäischen Einigung, dass wir in Cochem und Paris mit derselben Münze bezahlen können?</p>
+<nav class="band" aria-label="Zeitleiste des Films"><a class="seg" href="#intro" style="flex:10.60;background:#8C96AA" title="Einstieg ohne Text"><span></span></a><a class="seg" href="#p1" style="flex:44.54;background:#E4572E" title="Person 1"><span>P1</span></a><a class="seg" href="#p2" style="flex:41.84;background:#D6AE52" title="Person 2"><span>P2</span></a><a class="seg" href="#p3" style="flex:39.25;background:#3E7CB1" title="Person 3"><span>P3</span></a><a class="seg" href="#p4" style="flex:49.71;background:#5E9C6A" title="Person 4"><span>P4</span></a><a class="seg" href="#p5" style="flex:50.43;background:#9B6BB0" title="Person 5"><span>P5</span></a><a class="seg" href="#schluss" style="flex:4.00;background:#8C96AA" title="Kassenbon"><span></span></a><a class="seg" href="#quellen" style="flex:10.00;background:#5A6378" title="Quellen"><span></span></a></nav>
+<div class="ticks"><span style="left:0.00%">0:00</span><span style="left:23.96%">1:00</span><span style="left:47.93%">2:00</span><span style="left:71.89%">3:00</span><span style="left:95.86%">4:00</span></div>
+<div class="nav"><a href="#p1">Person 1</a><a href="#p2">Person 2</a><a href="#p3">Person 3</a><a href="#p4">Person 4</a><a href="#p5">Person 5</a><a href="#quellen">Quellen</a></div>
+<p class="hinweis">Gesprochen wird nur der große Text. In [eckigen Klammern] steht, was gerade im Bild passiert. Die Zeiten sind Schätzungen bei ruhigem Lesetempo; eure Aufnahmen dürfen ein paar Sekunden abweichen, die Animation wird danach angepasst.</p>
+
+<section class="person" id="p1" style="--pf:#E4572E">
+  <header class="ph">
+    <h2><span class="nr">1</span>Person 1 <small>Eine Klassenfahrt vor dem Euro</small></h2>
+    <p class="fenster"><b>0:11 – 0:54</b> · ca. 42 s · 89 Wörter</p>
+  </header>
+  <p class="einsatz"><b>Dein Einsatz:</b> Bäckerei in Paris: Die Bewegung friert ein, die Münze schwebt über der Theke und bekommt einen orangen Ring.</p>
+  <div class="beat"><div class="bz">0:11</div><div class="bt"><p class="regie">[Standbild in der Bäckerei, Münze leuchtet auf]</p><p class="sprech">Mit genau dieser Münze kann ich in Cochem bezahlen – und hier in Paris auch. Was hätte ich auf derselben Fahrt 1998 gemacht?</p></div></div><div class="beat"><div class="bz">0:22</div><div class="bt"><p class="regie">[Bild spult zurück auf 1998, Papierkarte faltet sich auf]</p><p class="sprech">Damals hätte ich D-Mark im Portemonnaie gehabt. In Frankreich galt aber der Franc.</p></div></div><div class="beat"><div class="bz">0:29</div><div class="bt"><p class="regie">[Wechselstube: D-Mark rein, Franc raus]</p><p class="sprech">Also musste ich vor der Reise zur Bank oder in eine Wechselstube und Franc besorgen.</p></div></div><div class="beat"><div class="bz">0:35</div><div class="bt"><p class="regie">[Schaufenster in Paris: Preisschild „20 F“]</p><p class="sprech">In Paris steht dann im Schaufenster: 20 Franc. Ist das teuer? Das weiß ich erst, wenn ich in D-Mark umrechne. Ungefähr sechs Mark.</p></div></div><div class="beat"><div class="bz">0:45</div><div class="bt"><p class="regie">[Viele Währungsnamen schieben sich zusammen]</p><p class="sprech">Heute zahlen wir in beiden Ländern mit Euro. Aber wie wurde aus vielen Währungen eine gemeinsame?</p></div></div>
+  <p class="ende"><b>Danach:</b> Zeitleiste oben im Bild, der Marker springt von 1998 auf „1. Januar 1999“.</p>
+</section>
+<section class="person" id="p2" style="--pf:#D6AE52">
+  <header class="ph">
+    <h2><span class="nr">2</span>Person 2 <small>Erst auf dem Konto, dann in der Hand</small></h2>
+    <p class="fenster"><b>0:56 – 1:35</b> · ca. 39 s · 86 Wörter</p>
+  </header>
+  <p class="einsatz"><b>Dein Einsatz:</b> Zeitleiste oben im Bild, der Marker springt von 1998 auf „1. Januar 1999“.</p>
+  <div class="beat"><div class="bz">0:56</div><div class="bt"><p class="regie">[Marker springt auf 1999, elf Punkte erscheinen]</p><p class="sprech">In zwei Schritten. Am 1. Januar 1999 startet der Euro in elf EU-Ländern, auch in Deutschland und Frankreich.</p></div></div><div class="beat"><div class="bz">1:05</div><div class="bt"><p class="regie">[Links wird auf dem Kontoauszug ein Euro-Betrag gebucht, rechts liegt D-Mark auf dem Tresen]</p><p class="sprech">Aber zuerst nur als Buchgeld. Das heißt: Der Euro steht auf dem Konto, aber noch nicht im Portemonnaie. Wer will, kann schon in Euro überweisen. Im Laden um die Ecke zahlt man aber weiter mit D-Mark.</p></div></div><div class="beat"><div class="bz">1:21</div><div class="bt"><p class="regie">[Marker springt auf 2002, die Kasse öffnet sich]</p><p class="sprech">Am 1. Januar 2002 kommt dann das Bargeld: Euro-Scheine und Euro-Münzen.</p></div></div><div class="beat"><div class="bz">1:27</div><div class="bt"><p class="regie">[Beide Bilder bleiben nebeneinander stehen]</p><p class="sprech">Den Euro gab es also schon drei Jahre lang – nur nicht zum Anfassen. Ab 2002 liegt er auch in der Hand.</p></div></div>
+  <p class="ende"><b>Danach:</b> Ein Fußball liegt auf der Ladentheke, am Preisschild steht „10,00 DM“.</p>
+</section>
+<section class="person" id="p3" style="--pf:#3E7CB1">
+  <header class="ph">
+    <h2><span class="nr">3</span>Person 3 <small>Zehn Mark werden zu 5,11 Euro</small></h2>
+    <p class="fenster"><b>1:38 – 2:15</b> · ca. 37 s · 86 Wörter</p>
+  </header>
+  <p class="einsatz"><b>Dein Einsatz:</b> Ein Fußball liegt auf der Ladentheke, am Preisschild steht „10,00 DM“.</p>
+  <div class="beat"><div class="bz">1:38</div><div class="bt"><p class="regie">[Ball auf der Theke, Preisschild 10,00 DM]</p><p class="sprech">Stellt euch vor, ihr hättet immer mit D-Mark bezahlt. Ihr wisst genau: Dieser Ball kostet zehn Mark.</p></div></div><div class="beat"><div class="bz">1:45</div><div class="bt"><p class="regie">[Preisschild dreht sich: 5,11 €, darunter der Kurs]</p><p class="sprech">Anfang 2002 dreht sich das Preisschild um: 5,11 Euro. Der Ball ist derselbe, nur die Währung ist neu. Ein Euro entsprach knapp zwei D-Mark. Von Mark auf Euro musste man also grob halbieren.</p></div></div><div class="beat"><div class="bz">1:59</div><div class="bt"><p class="regie">[Gedankenblase: „Ist das jetzt viel?“]</p><p class="sprech">Trotzdem fiel das vielen schwer. Bei zehn Mark hatte man ein Gefühl dafür. Aber fünf Euro – ist das jetzt viel? Viele haben erst mal jeden Preis im Kopf zurückgerechnet. So ein Preisgefühl muss man neu lernen.</p></div></div>
+  <p class="ende"><b>Danach:</b> Ein Handy mit zwei Angeboten für denselben Reiseführer erscheint.</p>
+</section>
+<section class="person" id="p4" style="--pf:#5E9C6A">
+  <header class="ph">
+    <h2><span class="nr">4</span>Person 4 <small>Vergleichen, bestellen, planen</small></h2>
+    <p class="fenster"><b>2:17 – 3:04</b> · ca. 47 s · 90 Wörter</p>
+  </header>
+  <p class="einsatz"><b>Dein Einsatz:</b> Ein Handy mit zwei Angeboten für denselben Reiseführer erscheint.</p>
+  <div class="beat"><div class="bz">2:17</div><div class="bt"><p class="regie">[Handy mit zwei Shops, Preise erscheinen]</p><p class="sprech">Was bringt uns der Euro heute? Zwei Beispiele. Vor der Klassenfahrt suche ich einen Reiseführer für Paris. Die Buchhandlung in Cochem will 14 Euro, ein Shop in Frankreich 16.</p></div></div><div class="beat"><div class="bz">2:31</div><div class="bt"><p class="regie">[14 € wird hervorgehoben]</p><p class="sprech">Ich sehe sofort, wo er günstiger ist – ohne Umrechnen. Die Preise können verschieden sein. Aber man kann sie direkt vergleichen.</p></div></div><div class="beat"><div class="bz">2:41</div><div class="bt"><p class="regie">[Reiseführer wandert in einen Versandkarton aus Frankreich]</p><p class="sprech">Jetzt die Sicht der Buchhandlung. Sie bestellt Reiseführer bei einem Verlag in Frankreich. Bestellung, Rechnung, Überweisung: alles in Euro.</p></div></div><div class="beat"><div class="bz">2:52</div><div class="bt"><p class="regie">[Rechnung 200,00 € = Überweisung 200,00 €]</p><p class="sprech">Stehen auf der Rechnung 200 Euro, werden 200 Euro überwiesen. Dazwischen kann sich kein Wechselkurs ändern. So können beide Seiten sicher planen.</p></div></div>
+  <p class="ende"><b>Danach:</b> Die Zwei-Euro-Münze in Großaufnahme vor dunkelblauem Grund.</p>
+</section>
+<section class="person" id="p5" style="--pf:#9B6BB0">
+  <header class="ph">
+    <h2><span class="nr">5</span>Person 5 <small>Was die Münze mit Einigung zu tun hat</small></h2>
+    <p class="fenster"><b>3:07 – 3:55</b> · ca. 48 s · 93 Wörter</p>
+  </header>
+  <p class="einsatz"><b>Dein Einsatz:</b> Die Zwei-Euro-Münze in Großaufnahme vor dunkelblauem Grund.</p>
+  <div class="beat"><div class="bz">3:07</div><div class="bt"><p class="regie">[Münze in Großaufnahme]</p><p class="sprech">Was hat diese Münze mit europäischer Einigung zu tun? Früher hatte jedes Land sein eigenes Geld.</p></div></div><div class="beat"><div class="bz">3:15</div><div class="bt"><p class="regie">[Europakarte: 21 Euro-Länder färben sich ein, Bulgarien leuchtet auf]</p><p class="sprech">Heute zahlen 21 der 27 EU-Länder mit dem Euro, seit Januar 2026 auch Bulgarien.</p></div></div><div class="beat"><div class="bz">3:24</div><div class="bt"><p class="regie">[Europäische Zentralbank in Frankfurt]</p><p class="sprech">Sie haben auch eine gemeinsame Geldpolitik. Die macht die Europäische Zentralbank. Ihr Ziel: Der Euro soll seinen Wert behalten.</p></div></div><div class="beat"><div class="bz">3:34</div><div class="bt"><p class="regie">[Münze dreht sich: europäische Seite, deutsche Seite]</p><p class="sprech">Das zeigt sogar die Münze: Eine Seite ist in allen Euro-Ländern gleich, die andere zeigt das Land – bei uns den Adler.</p></div></div><div class="beat"><div class="bz">3:43</div><div class="bt"><p class="regie">[Zurück in der Bäckerei: Die Münze landet auf der Theke]</p><p class="sprech">Dass unsere zwei Euro aus Cochem auch hier gelten, haben europäische Länder gemeinsam entschieden. Auf der Klassenfahrt merken wir das bei jedem Einkauf.</p></div></div>
+  <p class="ende"><b>Danach:</b> Der Kassenbon schiebt sich ins Bild – danach kommt die Quellenkarte.</p>
+</section>
+<h3 id="aufnahme">Aufnehmen und abgeben</h3>
+<ul class="a">
+<li>Jede Person nimmt ihren Block in <b>einer</b> Datei auf, mit einer Sekunde Stille am Anfang und am Ende.</li>
+<li>Ruhiger Raum, Handy etwa 20 cm vor dem Mund, nicht direkt hineinpusten. Lieber langsam und mit Pausen an den Punkten.</li>
+<li>Wenn ihr euch versprecht: kurz Pause, den ganzen Satz neu sprechen. Den Fehler schneiden wir raus.</li>
+<li>Formate: WAV, M4A oder MP3 gehen. Dateinamen:</li>
+</ul>
+<ul class="a"><li><code>projekt/audio/aufnahmen/person1.wav</code> – Person 1, 0:11–0:54</li><li><code>projekt/audio/aufnahmen/person2.wav</code> – Person 2, 0:56–1:35</li><li><code>projekt/audio/aufnahmen/person3.wav</code> – Person 3, 1:38–2:15</li><li><code>projekt/audio/aufnahmen/person4.wav</code> – Person 4, 2:17–3:04</li><li><code>projekt/audio/aufnahmen/person5.wav</code> – Person 5, 3:07–3:55</li></ul>
+<p class="hinweis">Zum Live-Sprechen im Unterricht gibt es die stumme Fassung des Films (<code>…_stumm.mp4</code>). Wer startet, sieht seinen Einsatz am Einsatzbild.</p>
+<h3>Geprüfte Zahlen</h3>
+<div class="scroll"><table><thead><tr><th>Was</th><th>Wert im Film</th><th>Quelle</th></tr></thead><tbody><tr><td>Start als Buchgeld</td><td>1. Januar 1999, 11 EU-Länder</td><td>EZB</td></tr><tr><td>Scheine und Münzen</td><td>1. Januar 2002</td><td>EZB</td></tr><tr><td>Fester Kurs D-Mark</td><td>1 € = 1,95583 DM</td><td>VO 2866/98</td></tr><tr><td>10 DM in Euro</td><td>10 : 1,95583 = 5,1129 ≈ 5,11 €</td><td>Rechnung</td></tr><tr><td>20 Franc in D-Mark (1998)</td><td>20 : 3,35 ≈ 5,97 ≈ 6 DM</td><td>aus VO 2866/98: 6,55957 : 1,95583 = 3,354</td></tr><tr><td>Euroraum heute</td><td>21 von 27 EU-Ländern, zuletzt Bulgarien am 1. Januar 2026</td><td>EZB, Rat der EU</td></tr><tr><td>EU-Länder ohne Euro</td><td>Dänemark, Polen, Rumänien, Schweden, Tschechien, Ungarn</td><td>Rat der EU</td></tr></tbody></table></div>
+<p class="hinweis">Ausgedachte Beispiele, im Film gekennzeichnet: 20 F für die Schneekugel, 14 € und 16 € für den Reiseführer, 200 € Rechnung, Kassenbeträge.</p>
+<h3>Falls die Klasse nachfragt</h3>
+<details><summary>Wer hat das beschlossen?</summary><p>Die Wirtschafts- und Währungsunion wurde 1992 im Vertrag von Maastricht vereinbart. Wirtschafts- und Währungsunion heißt: Die Länder stimmen ihre Wirtschaftspolitik ab, und wer die Bedingungen erfüllt, bekommt eine gemeinsame Währung.</p></details><details><summary>Warum elf und nicht zwölf?</summary><p>Griechenland kam 2001 als zwölftes Land dazu. Beim Bargeld 2002 waren also schon zwölf Länder dabei.</p></details><details><summary>Wie lange ging noch D-Mark?</summary><p>In Geschäften wurde die D-Mark noch bis Ende Februar 2002 angenommen. Bei der Bundesbank kann man D-Mark bis heute unbefristet in Euro umtauschen.</p></details><details><summary>Witziger Zufall</summary><p>Auch beim bulgarischen Lew lautet der feste Kurs 1 € = 1,95583 Lew, genau wie bei der D-Mark. Der Lew war früher an die D-Mark gekoppelt.</p></details><details><summary>Die Münze genauer</summary><p>Bei der 2-Euro-Münze ist der Kern silberfarben und der Ring goldfarben. Auf dem Rand der deutschen Münze steht „Einigkeit und Recht und Freiheit“. Im Film ist die Münze vereinfacht gezeichnet.</p></details>
+<h3 id="quellen">Quellen mit Links</h3>
+<ol class="q"><li><b>Schulbuch, S. 332–333, Methode „Erklärvideos zu den Meilensteinen der europäischen Integration“, Gruppe 2 „Der Euro“ (S. 333)</b><br><span>Ausgangsmaterial des Arbeitsauftrags. Der Buchtext stammt aus: Bundesministerium der Finanzen, „20 Jahre Euro: Eine erfolgreiche Währung“, 11.01.2019. Die Zahlen dort („19 Länder“, „340 Millionen“) sind Stand 2019 und kommen im Film nicht vor. Der QR-Code auf dem Foto ist nicht lesbar.</span></li><li><b>Bundesministerium der Finanzen: 20 Jahre Euro – Eine erfolgreiche Währung (11.01.2019)</b><br><a href="https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Europa/Euro/bedeutung-des-euro.html">https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Europa/Euro/bedeutung-des-euro.html</a><br><span>Quelle des Schulbuchtextes. Der Link führt zur Themenseite „Bedeutung des Euro“ des BMF; den Originalartikel findet man dort unter Europa/Euro.</span></li><li><b>Rat der EU: Beitritt zum Euro-Raum</b><br><a href="https://www.consilium.europa.eu/de/policies/join-the-euro-area/">https://www.consilium.europa.eu/de/policies/join-the-euro-area/</a><br><span>Wie ein Land den Euro einführt; Beschluss zu Bulgarien vom 8. Juli 2025.</span></li><li><b>EZB: Bulgarien führt den Euro ein (Pressemitteilung, 1. Januar 2026)</b><br><a href="https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.de.html">https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.de.html</a><br><span>Bulgarien ist seit 1. Januar 2026 im Euroraum; damit nutzen 21 EU-Staaten den Euro.</span></li><li><b>EZB: Einführung des Euro</b><br><a href="https://www.ecb.europa.eu/euro/intro/html/index.de.html">https://www.ecb.europa.eu/euro/intro/html/index.de.html</a><br><span>1. Januar 1999 Buchgeld, 1. Januar 2002 Bargeld.</span></li><li><b>EZB: Euro-Bargeldumstellung 2002</b><br><a href="https://www.ecb.europa.eu/euro/changeover/2002/html/index.de.html">https://www.ecb.europa.eu/euro/changeover/2002/html/index.de.html</a><br><span>Scheine und Münzen ab 1. Januar 2002; ab 1. März 2002 alleiniges Bargeld.</span></li><li><b>Verordnung (EG) Nr. 2866/98 des Rates vom 31. Dezember 1998 (Umrechnungskurse)</b><br><a href="https://eur-lex.europa.eu/eli/reg/1998/2866/oj">https://eur-lex.europa.eu/eli/reg/1998/2866/oj</a><br><span>1 Euro = 1,95583 DM; 1 Euro = 6,55957 französische Franc.</span></li><li><b>Deutsche Bundesbank: Euro-Münzen Deutschland</b><br><a href="https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/regulaere-umlaufmuenzen/deutschland-599308">https://www.bundesbank.de/de/aufgaben/bargeld/euro-muenzen/regulaere-umlaufmuenzen/deutschland-599308</a><br><span>Deutsche 1- und 2-Euro-Münze: Bundesadler, Kranz aus zwölf Sternen, Prägezeichen A, D, F, G, J.</span></li><li><b>EZB: Die 2-Euro-Münze</b><br><a href="https://www.ecb.europa.eu/euro/coins/2euro/html/index.de.html">https://www.ecb.europa.eu/euro/coins/2euro/html/index.de.html</a><br><span>Gemeinsame Seite mit Europakarte (seit 2007), Entwurf Luc Luycx.</span></li><li><b>Natural Earth (Kartengrundlage, gemeinfrei)</b><br><a href="https://www.naturalearthdata.com/">https://www.naturalearthdata.com/</a><br><span>Ländergrenzen 1:50 Mio. für Routen- und Europakarte.</span></li></ol>
+<p class="hinweis">Stand der Angaben: Dezember 2026.</p>
+</div></body></html>

@@ -1,0 +1,117 @@
+[
+ {
+  "name": "muenze_portemonnaie",
+  "t": 2.85,
+  "gain": 0.9
+ },
+ {
+  "name": "zug",
+  "t": 4.8,
+  "gain": 0.35
+ },
+ {
+  "name": "schritt_stop",
+  "t": 9.75,
+  "gain": 0.6
+ },
+ {
+  "name": "rueckspulen",
+  "t": 22.352,
+  "gain": 0.6
+ },
+ {
+  "name": "papier",
+  "t": 23.602,
+  "gain": 0.8
+ },
+ {
+  "name": "papier_kurz",
+  "t": 24.302,
+  "gain": 0.5
+ },
+ {
+  "name": "schein",
+  "t": 29.436,
+  "gain": 0.6
+ },
+ {
+  "name": "schein",
+  "t": 30.836,
+  "gain": 0.6
+ },
+ {
+  "name": "tick",
+  "t": 36.843,
+  "gain": 0.6
+ },
+ {
+  "name": "tick",
+  "t": 56.036,
+  "gain": 0.5
+ },
+ {
+  "name": "tippen",
+  "t": 69.669,
+  "gain": 0.45
+ },
+ {
+  "name": "tick",
+  "t": 80.636,
+  "gain": 0.5
+ },
+ {
+  "name": "kasse",
+  "t": 81.336,
+  "gain": 0.8
+ },
+ {
+  "name": "dreh",
+  "t": 105.378,
+  "gain": 0.8
+ },
+ {
+  "name": "pop",
+  "t": 146.934,
+  "gain": 0.5
+ },
+ {
+  "name": "pop",
+  "t": 149.248,
+  "gain": 0.5
+ },
+ {
+  "name": "karton",
+  "t": 162.483,
+  "gain": 0.6
+ },
+ {
+  "name": "papier_kurz",
+  "t": 167.905,
+  "gain": 0.4
+ },
+ {
+  "name": "papier_kurz",
+  "t": 168.997,
+  "gain": 0.4
+ },
+ {
+  "name": "papier_kurz",
+  "t": 170.089,
+  "gain": 0.4
+ },
+ {
+  "name": "muenze_dreh",
+  "t": 215.311,
+  "gain": 0.6
+ },
+ {
+  "name": "muenze_theke",
+  "t": 225.453,
+  "gain": 1
+ },
+ {
+  "name": "papier_kurz",
+  "t": 236.571,
+  "gain": 0.5
+ }
+]

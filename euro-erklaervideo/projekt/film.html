@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Mit zwei Euro nach Paris – Animation</title>
+<style>
+  @font-face { font-family: "Inter"; src: url(assets/fonts/Inter-Regular.otf); font-weight: 400; }
+  @font-face { font-family: "Inter"; src: url(assets/fonts/Inter-Medium.otf); font-weight: 500; }
+  @font-face { font-family: "Inter"; src: url(assets/fonts/Inter-SemiBold.otf); font-weight: 600; }
+  @font-face { font-family: "Inter"; src: url(assets/fonts/Inter-Bold.otf); font-weight: 700; }
+  @font-face { font-family: "Inter"; src: url(assets/fonts/Inter-ExtraBold.otf); font-weight: 800; }
+  @font-face { font-family: "Source Serif 4"; src: url(assets/fonts/SourceSerif4-latin-400-normal.ttf); font-weight: 400; }
+  @font-face { font-family: "Source Serif 4"; src: url(assets/fonts/SourceSerif4-latin-400-italic.ttf); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Source Serif 4"; src: url(assets/fonts/SourceSerif4-latin-600-normal.ttf); font-weight: 600; }
+  @font-face { font-family: "DejaVu Sans Mono"; src: url(assets/fonts/DejaVuSansMono.ttf); font-weight: 400; }
+  html, body { margin: 0; background: #0C1530; color: #F5EFE2; font-family: Inter, sans-serif; }
+  canvas { display: block; width: 1920px; height: 1080px; }
+  body:not(.render) canvas { width: min(100vw, 177.78vh - 120px); height: auto; margin: 0 auto; }
+  #ui { padding: 10px 16px; display: flex; gap: 12px; align-items: center; }
+  #ui input[type=range] { flex: 1; }
+  body.render #ui { display: none; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<div id="ui">
+  <button id="play">▶ / ❚❚ (Leertaste)</button>
+  <input id="pos" type="range" min="0" max="1000" step="0.1" value="0">
+  <span id="zeit">0:00.0</span>
+  <label><input id="ton" type="checkbox" checked> Geräusche</label>
+</div>
+<script src="daten/skript.js"></script>
+<script src="daten/timeline.js"></script>
+<script src="daten/karten.js"></script>
+<script src="src/grundlagen.js"></script>
+<script src="src/objekte.js"></script>
+<script src="src/szenen.js"></script>
+<script src="src/film.js"></script>
+</body>
+</html>
